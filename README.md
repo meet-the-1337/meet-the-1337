@@ -29,6 +29,22 @@
 | [**Pen-sec**](https://github.com/meet-the-1337/Pen-sec) | Metasploit resource script that automates Windows post-exploitation in a lab | Lab-only PoC | Metasploit, Windows |
 | [**SheroFetch**](https://github.com/meet-the-1337/SheroFetch) | Cross-platform desktop + Android app for organising a personal lossless music library | Releases for Windows, Linux, Android | TypeScript, Rust/Tauri, Python |
 
+### Toolbox
+
+Small utilities I built because I needed them. Each fixes one everyday annoyance.
+
+| Tool | The problem it fixes | Stack |
+|---|---|---|
+| [**CodeToPDF**](https://github.com/meet-the-1337/CodeToPDF) | Turns a source folder into a clean, printable PDF for submissions in under a second, so there's no more copying code into Word | Python |
+| [**keyclack**](https://github.com/meet-the-1337/keyclack) | System-wide mechanical keyboard sounds on Linux, with 8 switch profiles in a tray app | Python, PyQt6, evdev |
+
+### Coursework & team projects
+
+These are course and group builds, not solo research.
+
+- **capstone-hub**: software engineering capstone, built as a team project. The repo is private.
+- [**ClinicDesk**](https://github.com/nikshrma/ClinicDesk): Java desktop app built with a teammate. I contributed to it; I'm not the sole author.
+
 ### Tools I use
 
 **Security:** Burp Suite · Nmap · Wireshark · Metasploit · Wazuh · Linux privilege escalation
