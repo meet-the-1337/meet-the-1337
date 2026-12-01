@@ -37,6 +37,7 @@ Small utilities I built because I needed them. Each fixes one everyday annoyance
 |---|---|---|
 | [**CodeToPDF**](https://github.com/meet-the-1337/CodeToPDF) | Turns a source folder into a clean, printable PDF for submissions in under a second, so there's no more copying code into Word | Python |
 | [**keyclack**](https://github.com/meet-the-1337/keyclack) | System-wide mechanical keyboard sounds on Linux, with 8 switch profiles in a tray app | Python, PyQt6, evdev |
+| [**curio-reader**](https://github.com/meet-the-1337/curio-reader) | Opening a feed for a five-minute break costs half an hour. Curio shows one short, true story at a time instead | Python, PyQt6 |
 
 ### Coursework & team projects
 
